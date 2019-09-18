@@ -1,0 +1,14 @@
+# Description
+
+TechNexion VoiceHat includes four parts: TFA9892 (speaker), SPH0645(MIC), PCA9955(LEDs), 8 GPIO keys.
+[VoiceHat information page](https://shop.technexion.com/voicehat.html)
+
+TechNexion VoiceHat is used in Amazon Alexa project with TechNexion PICO-IMX7D/PICO-IMX8MQ:
+https://source.codeaurora.org/external/imxsupport/meta-avs-demos/tree/recipes-kernel/tfa98xx?h=imx-alexa-sdk
+
+# Compatible baseboard/SOM/software:
+| SOM  | BaseBoard | Software | 
+| ------------- |:-------------:|:-------------:|
+| PICO-IMX7D | PICO-PI | Yocto 2.5 | 
+| PICO-IMX8MQ | PICO-PI-8M | Yocto 2.5 |
+| PICO-IMX8MM | PICO-PI-8M | Yocto 2.5 |
