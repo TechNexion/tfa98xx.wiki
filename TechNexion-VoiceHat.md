@@ -49,7 +49,7 @@ imx-sph0645 sound-sph0645: sph0645 <-> 308c0000.sai mapping ok
 imx_sph0645_probe(): done
 ```
 
-Ensure that TFA9892(speaker) is initialized correctly.
+Ensure that TFA9892(speaker) driver is initialized correctly.
 ```
 snd_soc_tfa98xx: loading out-of-tree module taints kernel.
 tfa98xx_i2c_init(): TFA98XX driver version v6.5.5
