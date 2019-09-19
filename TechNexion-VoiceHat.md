@@ -26,6 +26,10 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 `# dmesg`
 
 ```
+OF: fdt: Machine model: TechNexion PICO-IMX7D and PI baseboard with VoiceHat
+```
+
+```
 snd_soc_tfa98xx: loading out-of-tree module taints kernel.
 tfa98xx_i2c_init(): TFA98XX driver version v6.5.5
 tfa98xx_i2c_probe(): addr=0x34
