@@ -85,7 +85,8 @@ tfa98xx_i2c_probe(): addr=0x35
 Found 2 codec(s)
 ```
 ## 3. Run test scripts in Yocto.
-We prepare the [test scripts](https://github.com/TechNexion-customization/voicehat_test) to test functions on VoiceHat.
+To make it easier for the user, we prepare the [test scripts](https://github.com/TechNexion-customization/voicehat_test) to test functions on VoiceHat.
+
 `# /opt/voicehat-test/voicehat_main.sh`
 
 ```
