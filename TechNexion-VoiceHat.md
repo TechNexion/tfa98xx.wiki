@@ -35,6 +35,7 @@ Decide the power supply of VoiceHat is from external power(J5, 12V) or baseboard
 
 ## 2. DIP SWITCH1: 
 Control the routing patch of the signal.
+
 `For PICO-IMX7D :` Set `D1, D3, D5, D7` as `UP(ON)`.
 `For PICO-IMX8MM/8MQ :` Set `D2, D4, D6, D8` as `UP(ON)`.
 
