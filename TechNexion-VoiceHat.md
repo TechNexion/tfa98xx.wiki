@@ -36,3 +36,13 @@ tfa98xx_i2c_probe(): addr=0x35
 Found 2 codec(s)
 ```
 
+```
+imx_sph0645_probe(): imx_sph0645_probe
+imx_sph0645_probe(): Found 1 codec(s)
+imx_sph0645_probe(): Reference clock found: pll_audio_main @ 663552000
+imx_sph0645_init():
+imx-sph0645 sound-sph0645: imx_sph0645_init,177: dai_init
+imx-sph0645 sound-sph0645: sph0645 <-> 308c0000.sai mapping ok
+imx_sph0645_probe(): done
+```
+
