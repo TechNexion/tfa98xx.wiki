@@ -21,6 +21,12 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 # Hardware Configuration
 ![voicehat_appearance.png](images/voicehat_appearance.png)
 
+1. J6 jumper header: 
+Decide the power supply of VoiceHat is from external power or baseboard.
+![voicehat_schematic_J6.png](images/voicehat_schematic_J6.png)
+
+![voicehat_schematic_SWITCH1.png](images/voicehat_schematic_SWITCH1.png)
+
 # Test VoiceHat in Yocto
 1. Set the correct DTB(device tree blob) with Voicehat support.
 
