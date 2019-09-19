@@ -43,7 +43,7 @@ Control the routing patch of the signal.
 ![voicehat_schematic_SWITCH1.png](images/voicehat_schematic_SWITCH1.png)
 
 # Test VoiceHat in Yocto
-## 1. Set the correct DTB(device tree blob) with Voicehat support.
+## 1. Set the correct DTB(device tree blob) with Voicehat support:
 
 For PICO-IMX7D with PICO-PI baseboard:
 ```
@@ -53,7 +53,7 @@ For PICO-PI rev.C2:
 => setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
 ```
 
-## 2. Check kernel message. 
+## 2. Check kernel message:
 
 `# dmesg`
 
@@ -84,7 +84,35 @@ tfa98xx_i2c_probe(): addr=0x35
 
 Found 2 codec(s)
 ```
-## 3. Run test scripts in Yocto.
+
+## 3. Check sound cards :
+```
+# cat /proc/asound/cards
+ 0 [SPH0645        ]: SPH0645 - SPH0645
+                      SPH0645
+ 1 [TFA9912        ]: TFA9912 - TFA9912
+                      TFA9912
+```
+```
+# aplay -l
+**** List of PLAYBACK Hardware Devices ****
+card 1: TFA9912 [TFA9912], device 0: HiFi multicodec-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
+```
+# arecord -l
+**** List of CAPTURE Hardware Devices ****
+card 0: SPH0645 [SPH0645], device 0: HiFi sph0645-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+card 1: TFA9912 [TFA9912], device 0: HiFi multicodec-0 []
+  Subdevices: 1/1
+  Subdevice #0: subdevice #0
+```
+
+## 4. Run test scripts in Yocto:
+
 To make it easier for the user, we prepare the [test scripts](https://github.com/TechNexion-customization/voicehat_test) to test functions on VoiceHat.
 
 `# /opt/voicehat-test/voicehat_main.sh`
