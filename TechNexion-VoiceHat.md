@@ -9,8 +9,8 @@ TFA9892 (speaker), SPH0645(MIC), PCA9955(LEDs), 8 GPIO keys.
 
 TechNexion VoiceHat is used in Amazon Alexa project with TechNexion PICO-IMX7D/PICO-IMX8MQ.
 
-NXP add a Yocto meta-layer("meta-avs-demos") to integrate Amazon Alexa SDK:
-[meta-avs-demos](https://source.codeaurora.org/external/imxsupport/meta-avs-demos/tree/recipes-kernel/tfa98xx?h=imx-alexa-sdk)
+NXP add a Yocto meta-layer("[meta-avs-demos]") to integrate Amazon Alexa SDK.
+[meta-avs-demos](https://source.codeaurora.org/external/imxsupport/meta-avs-demos/)
 
 # Compatible baseboard/SOM/software
 | SOM  | BaseBoard | Software | 
