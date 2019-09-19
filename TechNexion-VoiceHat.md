@@ -21,6 +21,12 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 # Test VoiceHat in Yocto
 1. Set the correct DTB(device tree blob) with Voicehat support.
 
+For PICO-IMX7D with PICO-PI baseboard:
+```
+setenv setfdt 'setenv fdtfile imx7d-pico-pi-voicehat.dtb'
+setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
+```
+
 2. Check kernel message
 
 `# dmesg`
