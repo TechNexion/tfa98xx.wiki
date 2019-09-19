@@ -16,8 +16,22 @@ NXP added a Yocto meta-layer("[meta-avs-demos](https://source.codeaurora.org/ext
 | PICO-IMX8MQ | PICO-PI-8M | After Yocto 2.5(included) |
 | PICO-IMX8MM | PICO-PI-8M | After Yocto 2.5(included) |
 
-PS. "meta-avs-demos" isn't integrated in TechNexnion Yocto 
+PS. "meta-avs-demos" isn't integrated in TechNexion Yocto 
 
 # Test VoiceHat in Yocto
+1. Set the correct DTB(device tree blob) with Voicehat support.
 
+2. Check kernel message 
+`# dmesg`
+
+```
+snd_soc_tfa98xx: loading out-of-tree module taints kernel.
+tfa98xx_i2c_init(): TFA98XX driver version v6.5.5
+tfa98xx_i2c_probe(): addr=0x34
+tfa98xx_i2c_probe(): TFA9912 detected
+tfa98xx_i2c_probe(): tfa98xx_i2c_probe Probe completed successfully!
+tfa98xx_i2c_probe(): addr=0x35
+
+Found 2 codec(s)
+```
 
