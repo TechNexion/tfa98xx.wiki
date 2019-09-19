@@ -15,6 +15,7 @@ NXP added a Yocto meta-layer("[meta-avs-demos](https://source.codeaurora.org/ext
 | PICO-IMX7D | PICO-PI | After Yocto 2.5(included) | 
 | PICO-IMX8MQ | PICO-PI-8M | After Yocto 2.5(included) |
 | PICO-IMX8MM | PICO-PI-8M | After Yocto 2.5(included) |
+| FLEX-IMX8MM | FLEX-PI | After Yocto 2.5(included) |
 
 PS. "meta-avs-demos" isn't integrated in TechNexion Yocto 
 
