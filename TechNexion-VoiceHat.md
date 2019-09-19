@@ -29,14 +29,27 @@ For PICO-PI rev.C2:
 => setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
 ```
 
-2. Check kernel message
+2. Check kernel message. 
 
 `# dmesg`
 
+Ensure that loaded DTB is correct.
 ```
 OF: fdt: Machine model: TechNexion PICO-IMX7D and PI baseboard with VoiceHat
 ```
 
+Ensure that SPH0645(MIC) driver is initialized correctly.
+```
+imx_sph0645_probe(): imx_sph0645_probe
+imx_sph0645_probe(): Found 1 codec(s)
+imx_sph0645_probe(): Reference clock found: pll_audio_main @ 663552000
+imx_sph0645_init():
+imx-sph0645 sound-sph0645: imx_sph0645_init,177: dai_init
+imx-sph0645 sound-sph0645: sph0645 <-> 308c0000.sai mapping ok
+imx_sph0645_probe(): done
+```
+
+Ensure that TFA9892(speaker) is initialized correctly.
 ```
 snd_soc_tfa98xx: loading out-of-tree module taints kernel.
 tfa98xx_i2c_init(): TFA98XX driver version v6.5.5
@@ -48,13 +61,5 @@ tfa98xx_i2c_probe(): addr=0x35
 Found 2 codec(s)
 ```
 
-```
-imx_sph0645_probe(): imx_sph0645_probe
-imx_sph0645_probe(): Found 1 codec(s)
-imx_sph0645_probe(): Reference clock found: pll_audio_main @ 663552000
-imx_sph0645_init():
-imx-sph0645 sound-sph0645: imx_sph0645_init,177: dai_init
-imx-sph0645 sound-sph0645: sph0645 <-> 308c0000.sai mapping ok
-imx_sph0645_probe(): done
-```
+
 
