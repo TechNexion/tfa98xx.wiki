@@ -5,9 +5,6 @@ TechNexion VoiceHat includes four parts:
 
 `TFA9892 (speaker)`, `SPH0645(MIC)`, `PCA9955(LEDs)`, `8 GPIO keys`.
 
-
-
-
 TechNexion VoiceHat is used in Amazon Alexa project with TechNexion PICO-IMX7D/PICO-IMX8MQ.
 
 NXP added a Yocto meta-layer("[meta-avs-demos](https://source.codeaurora.org/external/imxsupport/meta-avs-demos/)") to integrate Amazon Alexa SDK.
@@ -21,4 +18,6 @@ NXP added a Yocto meta-layer("[meta-avs-demos](https://source.codeaurora.org/ext
 
 PS. "meta-avs-demos" isn't integrated in TechNexnion Yocto 
 
-# Test TechNexion in Yocto
+# Test VoiceHat in Yocto
+
+
