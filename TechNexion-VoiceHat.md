@@ -19,6 +19,7 @@ NXP added a Yocto meta-layer("[meta-avs-demos](https://source.codeaurora.org/ext
 PS. "meta-avs-demos" isn't integrated in TechNexion Yocto 
 
 # Hardware Configuration
+![voicehat_appearance.png](images/voicehat_appearance.png)
 
 # Test VoiceHat in Yocto
 1. Set the correct DTB(device tree blob) with Voicehat support.
