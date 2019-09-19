@@ -22,7 +22,15 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 ![voicehat_appearance.png](images/voicehat_appearance.png)
 
 1. J6 jumper header: 
-Decide the power supply of VoiceHat is from external power or baseboard.
+
+Decide the power supply of VoiceHat is from external power(J5, 12V) or baseboard.
+
+`With Jumper on `Pin1 Pin2` and `Pin9 Pin10`:` VoiceHat uses the power from baseboard.
+
+`Without jumpers on `Pin1 Pin2` and `Pin9 Pin10`:` VoiceHat uses the power from external power(J5, 12V).
+
+(For PICO-IMX7D with PICO-PI, we suggest using external 12V power from J5.)
+
 ![voicehat_schematic_J6.png](images/voicehat_schematic_J6.png)
 
 ![voicehat_schematic_SWITCH1.png](images/voicehat_schematic_SWITCH1.png)
