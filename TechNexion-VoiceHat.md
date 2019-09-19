@@ -23,8 +23,10 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 
 For PICO-IMX7D with PICO-PI baseboard:
 ```
-setenv setfdt 'setenv fdtfile imx7d-pico-pi-voicehat.dtb'
-setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
+For PICO-PI rev.B1:
+=> setenv setfdt 'setenv fdtfile imx7d-pico-pi-voicehat.dtb'
+For PICO-PI rev.C2:
+=> setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
 ```
 
 2. Check kernel message
