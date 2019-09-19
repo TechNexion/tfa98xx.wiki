@@ -86,6 +86,8 @@ Found 2 codec(s)
 ```
 
 ## 3. Check sound cards :
+
+Ensure there are two sound cards in the system: SPH0645(MIC) and TFA9912(speaker).
 ```
 # cat /proc/asound/cards
  0 [SPH0645        ]: SPH0645 - SPH0645
@@ -93,6 +95,8 @@ Found 2 codec(s)
  1 [TFA9912        ]: TFA9912 - TFA9912
                       TFA9912
 ```
+
+Check if the ALSA PLAYBACK(`TFA9912`) and CAPTURE(`SPH0645`) devices exist.
 ```
 # aplay -l
 **** List of PLAYBACK Hardware Devices ****
