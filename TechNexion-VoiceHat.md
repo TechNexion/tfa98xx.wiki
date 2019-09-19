@@ -3,7 +3,7 @@
 
 TechNexion VoiceHat includes four parts:
 
-TFA9892 (speaker), SPH0645(MIC), PCA9955(LEDs), 8 GPIO keys.
+`TFA9892 (speaker)`, `SPH0645(MIC)`, `PCA9955(LEDs)`, `8 GPIO keys`.
 
 
 
