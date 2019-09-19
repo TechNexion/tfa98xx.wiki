@@ -21,7 +21,8 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 # Test VoiceHat in Yocto
 1. Set the correct DTB(device tree blob) with Voicehat support.
 
-2. Check kernel message 
+2. Check kernel message
+
 `# dmesg`
 
 ```
