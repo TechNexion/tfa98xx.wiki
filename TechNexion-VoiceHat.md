@@ -43,7 +43,7 @@ Control the routing patch of the signal.
 ![voicehat_schematic_SWITCH1.png](images/voicehat_schematic_SWITCH1.png)
 
 # Test VoiceHat in Yocto
-1. Set the correct DTB(device tree blob) with Voicehat support.
+## 1. Set the correct DTB(device tree blob) with Voicehat support.
 
 For PICO-IMX7D with PICO-PI baseboard:
 ```
@@ -53,7 +53,7 @@ For PICO-PI rev.C2:
 => setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
 ```
 
-2. Check kernel message. 
+## 2. Check kernel message. 
 
 `# dmesg`
 
@@ -84,6 +84,102 @@ tfa98xx_i2c_probe(): addr=0x35
 
 Found 2 codec(s)
 ```
+## 3. Run test scripts in Yocto.
+We prepare the [test scripts](https://github.com/TechNexion-customization/voicehat_test) to test functions on VoiceHat.
+`# /opt/voicehat-test/voicehat_main.sh`
 
+```
+***********************************
+      LED Testing
+***********************************
+
+***********************************
+      Speaker Testing
+***********************************
+
+speaker-test 1.1.5
+
+Playback device is hw:1
+Stream parameters are 48000Hz, S16_LE, 2 channels
+WAV file(s)
+
+Rate set to 48000Hz (requested 48000Hz)
+Buffer size range from 64 to 16384
+Period size range from 32 to 8192
+Using max buffer size 16384
+Periods = 4
+was set period_size = 4096
+was set buffer_size = 16384
+ 0 - Front Left
+
+ 1 - Front Right
+Time per period = 2.736881
+ 0 - Front Left
+ 1 - Front Right
+Time per period = 2.986900
+
+
+
+***********************************
+      MIC Testing
+***********************************
+Record for 5 sec, observe the volume bar, then playback:
+imx_sph0645_startup():
+Recording WAVE '/tmp/test.wav' : Signed 32 bit Little Endian, Ratimx_sph0645_trigger():
+e 48000 Hz, Stereo
+Plug PCM: Hardware PCM card 0 'SPH0645' device 0 subdevice 0
+Its setup is:
+  stream       : CAPTURE
+  access       : RW_INTERLEAVED
+  format       : S32_LE
+  subformat    : STD
+  channels     : 2
+  rate         : 48000
+  exact rate   : 48000 (48000/1)
+  msbits       : 32
+  buffer_size  : 8192
+  period_size  : 2048
+  period_time  : 42666
+  tstamp_mode  : NONE
+  tstamp_type  : MONOTONIC
+  period_step  : 1
+  avail_min    : 2048
+  period_event : 0
+  start_threshold  : 1
+  stop_threshold   : 8192
+  silence_threshold: 0
+  silence_size : 0
+  boundary     : 1073741824
+  appl_ptr     : 0
+  hw_ptr       : 0
+######+                          imx_sph0645_trigger():
+                  | 11%
+imx_sph0645_shutdown():
+
+Playing WAVE '/tmp/test.wav' : Signed 32 bit Little Endian, Rate 48000 Hz, Stereo
+
+
+
+
+***********************************
+      Button Testing
+***********************************
+Please PREV button
+PREV pressed
+Please PLAY button
+PLAY pressed
+Please NEXT button
+NEXT pressed
+Please UP button
+UP pressed
+Please DOWN button
+DOWN pressed
+Please MUTE button
+MUTE pressed
+Please PAIR button
+PAIR pressed
+Please ACT button
+ACT pressed
+```
 
 
