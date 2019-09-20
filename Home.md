@@ -46,14 +46,15 @@ Control the routing patch of the signal.
 # Test VoiceHat in Yocto
 ## 1. Set the correct DTB(device tree blob) with Voicehat support:
 
-For PICO-IMX7D with PICO-PI baseboard:
+### For PICO-IMX7D with PICO-PI baseboard:
 ```
 For PICO-PI rev.B1:
 => setenv setfdt 'setenv fdtfile imx7d-pico-pi-voicehat.dtb'
 For PICO-PI rev.C2:
 => setenv setfdt 'setenv fdtfile imx7d-pico-pi-c2-voicehat.dtb'
 ```
-For i.MX8MQ/i.MX8MM:
+### For i.MX8MQ/i.MX8MM:
+
 Please refer to:
 
 [Change DTB for i.MX8MQ](https://github.com/TechNexion/u-boot-edm/wiki/pico_imx8mq_kernel_imx_4.14.98_2.0.0_ga)
