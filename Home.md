@@ -217,5 +217,5 @@ ACT pressed
 ```
 # Troubleshooting
 ### 1. The board resets unexpectedly when it is playing or recording audio.
-Please
+Most cases for unexpected reset of the board are caused by insufficient power.
 
