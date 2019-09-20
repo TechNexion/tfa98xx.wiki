@@ -24,11 +24,11 @@ PS. "meta-avs-demos" isn't integrated in TechNexion Yocto
 
 ## 1. J6 jumper header: 
 
-Decide the power supply of VoiceHat is from external power(J5, 12V) or baseboard.
+Configure it to use the power supply of VoiceHat from external independent power(J5, 12V) or baseboard.
 
 `With Jumper on `Pin1 Pin2` and `Pin9 Pin10`:` VoiceHat uses the power from baseboard.
 
-`Without jumpers on `Pin1 Pin2` and `Pin9 Pin10`:` VoiceHat uses the power from external power(J5, 12V).
+`Without jumpers on `Pin1 Pin2` and `Pin9 Pin10`:` VoiceHat uses the power from external independent power(J5, 12V).
 
 (For PICO-IMX7D with PICO-PI, we suggest using external 12V power from J5.)
 
@@ -217,5 +217,13 @@ ACT pressed
 ```
 # Troubleshooting
 ### 1. The board resets unexpectedly when it is playing or recording audio.
+
 Most cases for unexpected reset of the board are caused by insufficient power.
 
+Please follow the [guide](https://github.com/TechNexion/tfa98xx/wiki#1-j6-jumper-header) to use external independent power supply for VoiceHat.
+
+### 2. If you don't see any sound cards shown under `/proc/asound/cards`
+
+Case 1. Check if the loaded DTB is the correct one with enabled VoiceHat.
+
+Case 2. Check J6 jumper to see if you configure J6 jumper header to use external independent power but the power cable isn't plugged to J5. 
