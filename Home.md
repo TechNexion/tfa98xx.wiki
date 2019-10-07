@@ -104,8 +104,11 @@ The `used count` should be 2.
 `used count 2` corresponds to `left` and `right` TFA98xx. 
 
 If TFA98xx off-tree module driver fails to be loaded.
+
 Please check if the firmware exists and is put in the correct path.
+
 (Yocto 2.5 already integrates TFA98xx firmware in the target image.)
+
 The firmware should be under the path:
 ```
 # ls -al /lib/firmware/tfa98/9912/TFA9892N1A_stereo_32FS.cnt
