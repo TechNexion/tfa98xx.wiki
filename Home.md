@@ -93,6 +93,26 @@ tfa98xx_i2c_probe(): addr=0x35
 Found 2 codec(s)
 ```
 
+Ensure the TFA98xx module driver are loaded successfully. 
+```
+# lsmod
+
+Module                  Size  Used by
+snd_soc_tfa98xx       147456  2
+```
+The `used count` should be 2.
+`used count 2` corresponds to `left` and `right` TFA98xx. 
+
+If TFA98xx off-tree module driver fails to be loaded.
+Please check if the firmware exists and is put in the correct path.
+(Yocto 2.5 already integrates TFA98xx firmware in the target image.)
+The firmware should be under the path:
+```
+# ls -al /lib/firmware/tfa98/9912/TFA9892N1A_stereo_32FS.cnt
+-r--r--r-- 1 root root 29090 Aug 20  2019 /lib/firmware/tfa98/9912/TFA9892N1A_stereo_32FS.cnt
+```
+
+
 ## 3. Check sound cards :
 
 Ensure there are two sound cards in the system: SPH0645(MIC) and TFA9912(speaker).
